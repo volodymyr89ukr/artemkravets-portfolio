@@ -69,7 +69,7 @@ export function ContactForm() {
                 rel="noopener noreferrer"
                 className="mt-1 block hover:text-white transition"
               >
-                @artemkravetsofficial ↗
+                @artemkravetsph ↗
               </a>
             </div>
             <div>

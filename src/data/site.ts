@@ -9,7 +9,7 @@ export const siteConfig = {
   url: 'https://your-domain.vercel.app',
   location: 'Vienna, Austria',
   email: 'artemkravetsofficialph@gmail.com',
-  instagram: 'https://www.instagram.com/artemkravetsofficial',
+  instagram: 'https://www.instagram.com/artemkravetsph',
   whatsapp: '+43 690 10174950',
   web3formsKey: 'b72dea08-fd35-4f08-9ae7-692d48499bab',
   cloudName: 'dzxyuuimk',
