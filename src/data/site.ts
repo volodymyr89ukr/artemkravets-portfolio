@@ -88,7 +88,7 @@ export const brandServices = [
 export type GalleryItem = {
   id: number;
   title: string;
-  tone: 'bw' | 'color';
+  tone: 'bw' | 'color' | 'business';
   orientation?: 'landscape';
   image: string;
 };
@@ -114,4 +114,12 @@ export const galleryItems: GalleryItem[] = [
   { id: 17, title: 'Staircase II',  tone: 'bw',    image: cdn('staircase/wow/img_0309') },
   { id: 18, title: 'Red Study',     tone: 'color', image: cdn('lena-2/wow/img_2401') },
   { id: 19, title: 'Veil',          tone: 'bw',    image: cdn('ballet/wow/img_0839') },
+  { id: 21, title: 'Presence',      tone: 'business', image: cdn('business/img_4527') },
+  { id: 22, title: 'Composure',     tone: 'business', image: cdn('business/img_4723') },
+  { id: 23, title: 'Tailored',      tone: 'business', image: cdn('business/img_4947') },
+  { id: 24, title: 'Reverie',       tone: 'bw',    image: cdn('new/img_5205') },
+  { id: 25, title: 'Open Frame',    tone: 'bw',    orientation: 'landscape', image: cdn('new/img_5229') },
+  { id: 26, title: 'Stillness',     tone: 'bw',    image: cdn('new/img_8000') },
+  { id: 27, title: 'Grace',         tone: 'bw',    image: cdn('new/img_8037') },
+  { id: 28, title: 'Contour',       tone: 'bw',    image: cdn('new/img_8156') },
 ];

@@ -7,6 +7,7 @@ import { galleryItems } from '@/data/site';
 const filters = [
   { value: 'bw', label: 'Black & White' },
   { value: 'color', label: 'Color' },
+  { value: 'business', label: 'Business' },
 ] as const;
 
 // Smart-crop on Cloudinary side so slightly off-ratio sources don't rely on blind CSS center-crop.
@@ -14,7 +15,7 @@ const thumb = (url: string, ar: '2:3' | '3:2') =>
   url.replace('/upload/f_auto,q_auto/', `/upload/c_fill,ar_${ar},g_auto,f_auto,q_auto/`);
 
 export function PortfolioGrid() {
-  const [activeTone, setActiveTone] = useState<'bw' | 'color'>('bw');
+  const [activeTone, setActiveTone] = useState<'bw' | 'color' | 'business'>('bw');
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const [mounted, setMounted] = useState(false);
 
