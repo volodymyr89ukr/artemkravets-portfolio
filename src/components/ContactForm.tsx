@@ -117,6 +117,7 @@ export function ContactForm() {
             <select name="sessionType" className={inputClass} style={inputStyle} defaultValue="Personal Studio Shooting">
               <option>Personal Studio Shooting</option>
               <option>Personal Outdoor Shooting</option>
+              <option>Business Portrait Session</option>
               <option>For Brands</option>
             </select>
           </label>

@@ -8,7 +8,7 @@ export function Services() {
           Pricing <span className="font-body">&amp;</span> Packages
         </h2>
       </div>
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {services.map((pkg) => (
           <article
             key={pkg.title}
@@ -27,10 +27,18 @@ export function Services() {
               <p className="font-display mt-1 text-4xl" style={{ color: 'var(--accent)' }}>
                 {pkg.price}
               </p>
-              <p className="mt-2 text-xs uppercase tracking-[0.25em]" style={{ color: 'var(--muted)' }}>
-                {pkg.priceNote}
-              </p>
+              {pkg.priceNote && (
+                <p className="mt-2 text-xs uppercase tracking-[0.25em]" style={{ color: 'var(--muted)' }}>
+                  {pkg.priceNote}
+                </p>
+              )}
             </div>
+
+            {pkg.summary && (
+              <p className="mb-6 text-sm leading-7" style={{ color: 'var(--muted)' }}>
+                {pkg.summary}
+              </p>
+            )}
 
             {/* Includes */}
             <p className="mb-5 text-xs uppercase tracking-[0.25em]" style={{ color: 'var(--muted)' }}>
@@ -45,7 +53,7 @@ export function Services() {
                 <span style={{ color: 'var(--accent)' }}>—</span>
                 <span>
                   <span className="block mb-1" style={{ color: 'var(--foreground)' }}>
-                    Full Creative Direction
+                    {pkg.directionLabel}
                   </span>
                   {pkg.creativeDirection}
                 </span>

@@ -29,13 +29,25 @@ export const stats = [
   { value: '48h', label: 'Average reply time' }
 ];
 
-export const services = [
+export type Service = {
+  title: string;
+  duration: string;
+  price: string;
+  priceNote?: string;
+  summary?: string;
+  photos: string;
+  directionLabel: string;
+  creativeDirection: string;
+};
+
+export const services: Service[] = [
   {
     title: 'Personal Studio Shooting',
     duration: '1 hour',
     price: '350 €',
     priceNote: '+ studio rent',
     photos: '15 edited photos selected by me (each additional edited photo — 20 €)',
+    directionLabel: 'Full Creative Direction',
     creativeDirection:
       'Concept development, styling, location, wardrobe selection, shoot coordination, and atmosphere — all thoughtfully arranged and managed by me.'
   },
@@ -45,8 +57,21 @@ export const services = [
     price: '350 €',
     priceNote: "+ photographer's travel expenses",
     photos: '15 edited photos (each additional edited photo — 20 €)',
+    directionLabel: 'Full Creative Direction',
     creativeDirection:
       'Concept development, styling, location, wardrobe selection, shoot coordination, and atmosphere — all thoughtfully arranged and managed by me.'
+  },
+  {
+    title: 'Business Portrait Session',
+    duration: '30 minutes',
+    price: '150 €',
+    summary:
+      'Natural, professional portraits for your LinkedIn profile, CV or company website.',
+    photos:
+      '5 edited portraits with light, natural retouching (each additional edited portrait — 20 €)',
+    directionLabel: 'Posing guidance',
+    creativeDirection:
+      "I'll guide you through each pose so you feel comfortable in front of the camera."
   }
 ];
 
